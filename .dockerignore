@@ -1,0 +1,11 @@
+.git
+.env
+.env.*
+
+bin/
+
+Dockerfile
+README.md
+compose.yml
+
+**/*_test.go
